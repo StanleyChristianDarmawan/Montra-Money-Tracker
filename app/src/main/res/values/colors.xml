@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="colorIncome">#4CAF50</color> <color name="colorExpense">#E53935</color> <color name="colorCardBackground">#FFFFFF</color>
+    <color name="colorBackgroundApp">#F5F5F5</color> <color name="colorTextPrimary">#212121</color>
+    <color name="colorTextSecondary">#757575</color>
+
+    <color name="darkBackground">#121212</color>
+    <color name="darkSurface">#1E1E1E</color>
+    <color name="textPrimary">#FFFFFF</color>
+    <color name="textSecondary">#B0B0B0</color>
+    <color name="brandPurple">#673AB7</color>
+</resources>
